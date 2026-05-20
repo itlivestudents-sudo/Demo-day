@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Homework Scanner AI</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="status-bar">
+      <span>9:41</span>
+      <div class="status-icons">
+        <i class="fas fa-signal"></i>
+        <i class="fas fa-wifi"></i>
+        <i class="fas fa-battery-full"></i>
+      </div>
+    </header>
+
+    <main class="screens">
+      <section id="splash" class="screen active">
+        <div class="hero-card">
+          <div class="hero-icon">
+            <i class="fas fa-camera"></i>
+          </div>
+          <h1>Homework Scanner AI</h1>
+          <p>AI yordamida tez va aniq skanerlash</p>
+          <button class="primary-btn" data-screen="dashboard">Boshlash</button>
+        </div>
+      </section>
+
+      <section id="dashboard" class="screen">
+        <div class="page-head">
+          <div>
+            <p class="small-label">Assalomu alaykum</p>
+            <h2>Azizbek</h2>
+          </div>
+          <div class="profile-badge">
+            <span>AI</span>
+          </div>
+        </div>
+
+        <p class="headline">Matematika darsiga hozir tayyorlaning.</p>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <span class="stat-value">75%</span>
+            <span class="stat-label">Progress</span>
+          </article>
+          <article class="stat-card soft">
+            <span class="stat-value">12.4</span>
+            <span class="stat-label">soat</span>
+          </article>
+        </div>
+
+        <button class="primary-btn full" data-screen="camera">
+          <i class="fas fa-camera"></i>
+          Hujjatni skanerlash
+        </button>
+
+        <div class="subject-list">
+          <h3>Fanlar</h3>
+          <div class="subject-grid">
+            <div class="subject-card">
+              <span>📐</span>
+              <strong>Matematika</strong>
+            </div>
+            <div class="subject-card">
+              <span>⚡</span>
+              <strong>Fizika</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="camera" class="screen">
+        <div class="screen-header">
+          <h3>AI Skaner</h3>
+          <p>Hujjatni to‘g‘ri burchakda joylashtiring.</p>
+        </div>
+        <div class="scanner-frame">
+          <div class="scanner-glow">
+            <i class="fas fa-camera"></i>
+            <p>Formulani kadrlang...</p>
+          </div>
+        </div>
+        <button class="primary-btn full" data-screen="analysis">Skanerlash</button>
+      </section>
+
+      <section id="analysis" class="screen">
+        <div class="analysis-card">
+          <h3>AI Tahlil</h3>
+          <p>Topilgan formula va yechimga tayyorlanmoqda.</p>
+          <pre>x = [-b ± √(b² - 4ac)] / (2a)</pre>
+          <button class="secondary-btn full" data-screen="solution">Yechimni ko‘rish</button>
+        </div>
+      </section>
+
+      <section id="solution" class="screen">
+        <div class="solution-card">
+          <h3>3x + 5 = 20</h3>
+          <div class="solution-step">
+            <span>1-qadam</span>
+            <p>3x = 15</p>
+          </div>
+          <div class="solution-step">
+            <span>2-qadam</span>
+            <p>x = 5</p>
+          </div>
+          <button class="secondary-btn full" data-screen="chat">AI bilan suhbat</button>
+        </div>
+      </section>
+
+      <section id="chat" class="screen">
+        <div class="chat-top">
+          <div>
+            <h3>Math AI</h3>
+            <span>Online</span>
+          </div>
+          <i class="fas fa-robot"></i>
+        </div>
+
+        <div class="chat-window">
+          <div class="chat-message received">x² + 5x + 6 = 0 ni yeching</div>
+          <div class="chat-message sent">Bu kvadrat tenglama. Diskriminantni hisoblaymiz: D = 25 - 24 = 1</div>
+        </div>
+
+        <div class="chat-input-wrap">
+          <input id="chatInput" type="text" placeholder="Savolingizni yozing..." />
+          <button id="sendBtn"><i class="fas fa-paper-plane"></i></button>
+        </div>
+      </section>
+
+      <section id="weekly" class="screen">
+        <div class="weekly-card">
+          <h3>Haftalik Hisobot</h3>
+          <div class="score-badge">85</div>
+          <p>/ 100 ball</p>
+          <blockquote>“Siz o‘tgan haftaga nisbatan 12% yaxshilandingiz!”</blockquote>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav">
+      <button class="nav-btn" data-screen="dashboard"><i class="fas fa-home"></i><span>Asosiy</span></button>
+      <button class="nav-btn" data-screen="camera"><i class="fas fa-camera"></i><span>Skaner</span></button>
+      <button class="nav-btn" data-screen="chat"><i class="fas fa-robot"></i><span>AI</span></button>
+      <button class="nav-btn" data-screen="weekly"><i class="fas fa-chart-bar"></i><span>Hisobot</span></button>
+    </nav>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
